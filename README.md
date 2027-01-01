@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Sabari
 
-<!--
-**sabarivasan9/sabarivasan9** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+B.Tech Mechatronics Engineering student at SRM Institute of Science and Technology, specialising in IIoT and Systems Engineering.
 
-Here are some ideas to get you started:
+I am building at the intersection of AI, Python, IoT and automation.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Currently building
+- An AI agent that turns long-form videos into short-form clips for creators
+- Machine learning projects, starting with image classification
+- Python and embedded systems skills through hands-on practice
+
+## Interests
+AI/ML, AI agents, automation, robotics, embedded systems, IoT and industrial automation.
+
+## Internship
+Machine Learning Intern at InAmigos Foundation.
